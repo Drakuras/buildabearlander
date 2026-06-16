@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build-A-Bear Rewards — Claim your $250 reward</title>
+    <meta name="description"
+        content="Claim your $250 reward towards Build-A-Bear by completing a few quick sponsored offers." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Top Bear Image -->
+    <div class="top-image">
+        <img src="bear-logo.png" alt="Build-A-Bear" />
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1 class="brand">Build-A-Bear Rewards</h1>
+        <p class="tagline">Claim your <strong>$250 reward</strong></p>
+    </header>
+
+    <!-- Steps (visible on first load) -->
+    <section class="steps">
+        <h2 class="steps-heading">How to claim</h2>
+
+        <div class="step">
+            <div class="step-circle">1</div>
+            <div class="step-text">
+                <strong>Tap Claim Now</strong>
+                <span>Register and verify your eligibility</span>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-circle">2</div>
+            <div class="step-text">
+                <strong>Complete Offers</strong>
+                <span>A few quick sponsored offers unlock your reward</span>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-circle">3</div>
+            <div class="step-text">
+                <strong>Receive Your Reward</strong>
+                <span>Your $250 card is sent to your door</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-wrap">
+        <a href="https://giftclick.org/aff_c?offer_id=4664&aff_id=32911" class="cta-btn">
+            Claim Now →
+        </a>
+        <p class="disclaimer">Completing sponsored offers is required to claim your reward.</p>
+    </div>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2 class="faq-heading">FAQs</h2>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggle(this)">
+                How do I claim my reward?
+                <span class="chevron">▾</span>
+            </button>
+            <div class="faq-a">
+                <p>Tap "Claim Now", complete the required sponsored offers, and your $250 Build-A-Bear reward will be
+                    processed and sent to you.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggle(this)">
+                Is this offer free?
+                <span class="chevron">▾</span>
+            </button>
+            <div class="faq-a">
+                <p>Yes. There is no fee to claim. You simply need to complete a few sponsored offers to qualify.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggle(this)">
+                How long does delivery take?
+                <span class="chevron">▾</span>
+            </button>
+            <div class="faq-a">
+                <p>After completing offers and submitting your info, your reward card is typically delivered within 6–8
+                    weeks.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggle(this)">
+                Why do I need to complete offers?
+                <span class="chevron">▾</span>
+            </button>
+            <div class="faq-a">
+                <p>Our promotional partners fund the reward program. Completing offers is the verification step required
+                    to unlock your reward at no cost to you.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Bottom CTA -->
+    <div class="cta-wrap bottom-cta">
+        <a href="https://giftclick.org/aff_c?offer_id=4664&aff_id=32911" class="cta-btn">
+            Claim Now →
+        </a>
+        <p class="disclaimer">Completing sponsored offers is required to claim your reward.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>This site is not affiliated with Build-A-Bear Workshop, Inc. Completion of sponsored offers is required to
+            receive reward.</p>
+        <p>© 2025 Bear Rewards. <a href="#">Terms</a> · <a href="#">Privacy</a></p>
+    </footer>
+
+    <script>
+        function toggle(btn) {
+            const item = btn.closest('.faq-item');
+            const open = item.classList.toggle('open');
+            document.querySelectorAll('.faq-item').forEach(i => {
+                if (i !== item) i.classList.remove('open');
+            });
+            if (!open) item.classList.remove('open');
+        }
+    </script>
+</body>
+
+</html>
